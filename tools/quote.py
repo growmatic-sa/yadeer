@@ -44,13 +44,13 @@ tr.t td{{background:#008F82;color:#fff;font-weight:900;font-size:13.5px;border:0
 <div class="meta"><h1>عرض سعر</h1><div>المرجع: <b class="lat">{e(q["ref"])}</b></div><div>التاريخ: <b class="lat">{e(q["date"])}</b></div><div>صلاحية العرض: <b>{e(q["valid"])}</b></div></div></div>
 <div class="parties"><div class="box"><h4>مقدَّم إلى</h4><p><b>{e(q["client"])}</b></p><small>السجل التجاري: {e(q.get("client_cr","................"))}</small><small>الرقم الضريبي: {e(q.get("client_vat","................"))}</small></div>
 <div class="box"><h4>مقدِّم العرض</h4><p><b>يدير للتسويق الإلكتروني</b></p><small>السجل التجاري: <span class="lat">7028759400</span> · الرقم الضريبي: <span class="lat">311270053300003</span></small><small>جوال: <span class="lat">0534644498</span></small></div></div>
-<div class="title"><h2>{e(q["subject"])}</h2><span>اشتراك شهري</span></div>
+<div class="title"><h2>{e(q["subject"])}</h2><span>{e(q.get("badge","اشتراك شهري"))}</span></div>
 {svc}
 <h3 class="sec">العرض المالي</h3>
 <table><tr><th>البند</th><th class="a">المبلغ (ر.س)</th></tr>
 <tr><td>{e(q["fee_label"])} (غير شاملة الضريبة)</td><td class="a">{f(price)}</td></tr>
 <tr><td>ضريبة القيمة المضافة 15%</td><td class="a">{f(vat)}</td></tr>
-<tr class="t"><td>الإجمالي الشهري شامل الضريبة</td><td class="a">{f(total)}</td></tr></table>
+<tr class="t"><td>{e(q.get("total_label","الإجمالي الشهري شامل الضريبة"))}</td><td class="a">{f(total)}</td></tr></table>
 <h3 class="sec">الشروط والملاحظات</h3><ul class="notes">{notes}</ul>
 <h3 class="sec">بيانات الحساب البنكي</h3><div class="bank">
 <div class="box"><b>مصرف الراجحي</b><small>رقم الحساب: <span class="lat">29600-001-0006080824624</span></small><small>الآيبان: <span class="lat">SA9080000296608010824624</span></small></div>
